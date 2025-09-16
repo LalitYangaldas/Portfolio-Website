@@ -28,9 +28,6 @@ import tesla from "./company/tesla.png";
 import pricewise from "./pricewise.png";
 import freescribe from "./freescribe.png";
 import storygen from "./storygen.png";
-import carrent from "./carrent.png";
-import jobit from "./jobit.png";
-import tripguide from "./tripguide.png";
 import dashboard from "./dashboard.png";
 import crypto from "./crypto.png";
 import resto from "./resto.png";
@@ -60,9 +57,6 @@ export {
   shopify,
   starbucks,
   tesla,
-  carrent,
-  jobit,
-  tripguide,
   pricewise,
   freescribe,
   storygen,

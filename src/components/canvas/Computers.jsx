@@ -51,7 +51,7 @@ const Computers = ({ isMobile }) => {
       <primitive
         object={computer.scene}
         scale={isMobile ? 0.7 : 0.75}
-        position={[isMobile ? [0, -3, -2.2]:-4, -3.25, -1.5]}
+        position={isMobile ? [0, -3, -2.2] : [-4, -3.25, -1.5]}  // ✅ Fixed
         rotation={[-0.01, -0.2, -0.1]}
       />
     </group>
